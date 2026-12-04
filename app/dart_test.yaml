@@ -1,0 +1,6 @@
+# 음성 서버 를 쓰는 시험은 그냥 flutter test 에서 빠진다 — 관문이 나쵸 목소리 서버가 내려가 있으면 켜서(46GB) 그 자리의 다른 일을 밀어낸다
+tags:
+  dgx:
+    skip: "음성 서버 나쵸 목소리 서버를 쓴다(내려가 있으면 켠다) — flutter test --run-skipped --tags dgx"
+  net:
+    skip: "OpenGateway 와 이 맥의 찾기 명령을 실제로 부른다(토큰이 든다) — flutter test --run-skipped --tags net"
